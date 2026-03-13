@@ -7,3 +7,4 @@ venv/
 venv
 .env
 notebook.md
+__pycache__/
