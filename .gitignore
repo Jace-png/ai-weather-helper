@@ -1,0 +1,9 @@
+*.pyc
+*.log
+.vscode/
+.idea/
+.jbeval/
+venv/
+venv
+.env
+notebook.md
